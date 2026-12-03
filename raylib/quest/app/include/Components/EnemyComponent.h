@@ -12,6 +12,7 @@ namespace Gameplay
         Moving_Right,
         Start_Up,
         Idle,
+        Pursuit,
         Attacking
     };
 
