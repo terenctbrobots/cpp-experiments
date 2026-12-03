@@ -1,4 +1,4 @@
-#include "Systems/EnemySystem.h"
+#include "Systems/EnemyPatrolSystem.h"
 
 #include "Animation.h"
 #include "AssetManager.h"
@@ -131,7 +131,7 @@ namespace
     }
 } // namespace
 
-void EnemySystem::Init(gaia::ecs::World& world)
+void EnemyPatrolSystem::Init(gaia::ecs::World& world)
 {
     m_Query = world.query()
                   .all<Gameplay::EnemyComponent&>()
@@ -142,7 +142,7 @@ void EnemySystem::Init(gaia::ecs::World& world)
                   .all<const Gameplay::Transform2D>();
 }
 
-void EnemySystem::Update(float dt)
+void EnemyPatrolSystem::Update(float dt)
 {
     m_Query.each(
         [&](gaia::ecs::Entity entity1, Gameplay::EnemyComponent& enemy, Gameplay::VelocityComponent& velocity,

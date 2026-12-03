@@ -2,7 +2,7 @@
 
 #include <gaia.h>
 
-struct EnemySystem
+struct EnemyPatrolSystem
 {
     gaia::ecs::Query m_Query;
 
