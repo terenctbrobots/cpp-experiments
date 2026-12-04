@@ -12,6 +12,7 @@ class VulkanAppConan(ConanFile):
         self.requires("glfw/3.4")
         self.requires("glm/1.0.1")
         self.requires("vulkan-headers/1.3.290.0")
+        self.requires("spdlog/1.16.0")
 
     def layout(self):
         cmake_layout(self)

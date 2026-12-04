@@ -1,19 +1,21 @@
 
 #define GLFW_INCLUDE_VULKAN
 #include <GLFW/glfw3.h>
-#include <vulkan/vulkan.h>
-
 #include <cstdlib>
 #include <iostream>
 #include <vector>
+#include <vulkan/vulkan.h>
 
-int main() {
-    if (!glfwInit()) {
+int main()
+{
+    if (!glfwInit())
+    {
         std::cerr << "Failed to initialize GLFW\n";
         return EXIT_FAILURE;
     }
 
-    if (!glfwVulkanSupported()) {
+    if (!glfwVulkanSupported())
+    {
         std::cerr << "Vulkan is not supported on this system\n";
         glfwTerminate();
         return EXIT_FAILURE;
@@ -23,7 +25,8 @@ int main() {
     glfwWindowHint(GLFW_RESIZABLE, GLFW_FALSE);
 
     GLFWwindow* window = glfwCreateWindow(800, 600, "Vulkan + GLFW Triangle Setup", nullptr, nullptr);
-    if (!window) {
+    if (!window)
+    {
         std::cerr << "Failed to create GLFW window\n";
         glfwTerminate();
         return EXIT_FAILURE;
@@ -51,14 +54,16 @@ int main() {
 
     VkInstance instance = VK_NULL_HANDLE;
     VkResult result = vkCreateInstance(&createInfo, nullptr, &instance);
-    if (result != VK_SUCCESS) {
+    if (result != VK_SUCCESS)
+    {
         std::cerr << "Failed to create VkInstance (VkResult: " << result << ")\n";
         glfwDestroyWindow(window);
         glfwTerminate();
         return EXIT_FAILURE;
     }
 
-    while (!glfwWindowShouldClose(window)) {
+    while (!glfwWindowShouldClose(window))
+    {
         glfwPollEvents();
     }
 
