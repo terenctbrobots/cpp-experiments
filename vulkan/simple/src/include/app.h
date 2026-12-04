@@ -13,6 +13,11 @@ class App
     bool Setup();
     bool Shutdown();
 
+    GLFWwindow* GetWindow()
+    {
+        return m_Window;
+    }
+
     private:
     GLFWwindow* m_Window;
     VkInstance m_Instance;
