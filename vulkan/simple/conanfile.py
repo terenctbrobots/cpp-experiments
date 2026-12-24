@@ -9,11 +9,17 @@ class VulkanAppConan(ConanFile):
     generators = "CMakeDeps", "CMakeToolchain"
 
     def requirements(self):
-        self.requires("glfw/3.4")
+        self.requires("vk-bootstrap/1.4.350")
         self.requires("glm/1.0.3")
-        self.requires("vulkan-headers/1.4.357.0")
-        self.requires("vulkan-utility-libraries/1.4.357.0")
-        self.requires("spdlog/1.16.0")
+        self.requires("vulkan-headers/1.4.350.0")
+        self.requires("vulkan-utility-libraries/1.4.350.0")
+        self.requires("vulkan-memory-allocator/3.3.0")
+        self.requires("sdl/3.4.16")
+        self.requires("stb/cci.20261021")
+        self.requires("spdlog/1.17.0")
+        self.requires("fastgltf/1.0.3")
+        self.requires("imgui/1.93.1")
+        self.requires("fmt/12.1.0")
 
     def layout(self):
         cmake_layout(self)

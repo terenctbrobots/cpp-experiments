@@ -9,10 +9,10 @@ find_package(vulkan-headers CONFIG QUIET)
 find_package(VulkanUtilityLibraries QUIET)
 find_package(Vulkan REQUIRED)
 find_package(spdlog REQUIRED)
+find_package(vk-bootstrap CONFIG REQUIRED)
 
 add_executable(vulkan_simple
     src/main.cpp
-    src/app.cpp
     )
 
 target_include_directories(vulkan_simple PUBLIC src/include)
@@ -23,6 +23,7 @@ if(TARGET vulkan-headers::vulkan-headers)
     vulkan-headers::vulkan-headers
     Vulkan::UtilityHeaders
     Vulkan::Vulkan
+    vk-bootstrap::vk-bootstrap
     spdlog::spdlog
 )
 else()
