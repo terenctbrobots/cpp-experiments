@@ -12,9 +12,11 @@ find_package(spdlog REQUIRED)
 find_package(vk-bootstrap CONFIG REQUIRED)
 find_package(fmt CONFIG REQUIRED)
 find_package(glm CONFIG REQUIRED)
+find_package(SDL2 REQUIRED CONFIG)
 
 add_executable(vulkan_simple
     src/main.cpp
+    src/vk_engine.cpp
     )
 
 target_include_directories(vulkan_simple PUBLIC src/include)
@@ -26,6 +28,7 @@ if(TARGET vulkan-headers::vulkan-headers)
     Vulkan::Vulkan
     GPUOpen::VulkanMemoryAllocator
     vk-bootstrap::vk-bootstrap
+    SDL2::SDL2
     glm::glm
     fmt::fmt
     spdlog::spdlog
