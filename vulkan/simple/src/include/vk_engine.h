@@ -17,6 +17,12 @@ class VulkanEngine
 
     static VulkanEngine& Get();
 
+    VkInstance _instance;                      // Vulkan library handle
+    VkDebugUtilsMessengerEXT _debug_messenger; // Vulkan debug output handle
+    VkPhysicalDevice _chosenGPU;               // GPU chosen as the default device
+    VkDevice _device;                          // Vulkan device for commands
+    VkSurfaceKHR _surface;                     // Vulkan window surface
+
     // initializes everything in the engine
     void init();
 
@@ -28,5 +34,11 @@ class VulkanEngine
 
     // run main loop
     void run();
+
+    private:
+    void init_vulkan();
+    void init_swapchain();
+    void init_commands();
+    void init_sync_structures();
 };
 //< intro

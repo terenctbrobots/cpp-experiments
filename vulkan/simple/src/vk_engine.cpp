@@ -7,6 +7,9 @@
 #include <thread>
 #include <vk_initializers.h>
 #include <vk_types.h>
+
+// bootstrap library
+#include "VkBootstrap.h"
 //< includes
 
 //> init
@@ -32,8 +35,33 @@ void VulkanEngine::init()
     _window = SDL_CreateWindow("Vulkan Engine", SDL_WINDOWPOS_UNDEFINED, SDL_WINDOWPOS_UNDEFINED, _windowExtent.width,
                                _windowExtent.height, window_flags);
 
+    // load the core Vulkan structures
+    init_vulkan();
+
+    init_swapchain();
+
+    init_commands();
+
+    init_sync_structures();
+
     // everything went fine
     _isInitialized = true;
+}
+
+void VulkanEngine::init_vulkan()
+{
+}
+
+void VulkanEngine::init_swapchain()
+{
+}
+
+void VulkanEngine::init_commands()
+{
+}
+
+void VulkanEngine::init_sync_structures()
+{
 }
 //< init
 
