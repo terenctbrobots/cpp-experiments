@@ -1,8 +1,8 @@
 ﻿//> includes
 #include "vk_engine.h"
 
-#include <SDL3/SDL.h>
-#include <SDL3/SDL_vulkan.h>
+#include <SDL.h>
+#include <SDL_vulkan.h>
 #include <chrono>
 #include <thread>
 #include <vk_initializers.h>

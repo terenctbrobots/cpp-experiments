@@ -1,9 +1,14 @@
+#include <vk_engine.h>
 
-#include "VkBootstrap.h"
-
-#include <vk_initializers.h>
-#include <vk_types.h>
-
-int main()
+int main(int argc, char* argv[])
 {
+    VulkanEngine engine;
+
+    engine.init();
+
+    engine.run();
+
+    engine.cleanup();
+
+    return 0;
 }
