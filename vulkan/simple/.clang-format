@@ -10,7 +10,7 @@ IncludeCategories:
 # Tell Clang-Format to place opening braces on a new line for everything
 BreakBeforeBraces: Allman
 IndentWidth: 4
-AccessModifierOffset: 0
+AccessModifierOffset: -4
 TabWidth: 4
 UseTab: Never
 # Set the maximum line length before Clang-Format forces a wrap
