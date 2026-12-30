@@ -19,6 +19,7 @@ find_package(SDL2 REQUIRED CONFIG)
 add_executable(vulkan_simple
     src/main.cpp
     src/vk_engine.cpp
+    src/vk_initializers.cpp
     )
 
 target_include_directories(vulkan_simple PUBLIC src/include)
