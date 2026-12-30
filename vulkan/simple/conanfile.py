@@ -16,7 +16,6 @@ class VulkanAppConan(ConanFile):
         self.requires("vulkan-memory-allocator/3.3.0")
         self.requires("sdl/[~2.32]")
         self.requires("stb/cci.20261021")
-        self.requires("spdlog/1.17.0")
         self.requires("fastgltf/1.0.3")
         self.requires("imgui/1.93.1")
         self.requires("fmt/12.1.0")
